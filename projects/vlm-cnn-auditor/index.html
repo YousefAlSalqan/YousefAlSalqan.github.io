@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>VLM-CNN Auditor | Yousef Al-Salqan</title>
+  <meta name="description" content="A video review tool that uses a second model to flag objects YOLO might have missed.">
+  <link rel="icon" href="../../assets/favicon.png" type="image/png">
+  <link rel="stylesheet" href="../../styles.css">
+  <script src="../../script.js" defer></script>
+</head>
+<body class="project-portfolio">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap mast">
+      <a class="mark" href="../../">Yousef Al-Salqan</a>
+      <nav aria-label="Main navigation">
+        <a href="../../">Home</a>
+        <a href="../">Projects</a>
+        <a href="../../#experience">Experience</a>
+      </nav>
+      <label class="theme-control" hidden>Theme
+        <select id="theme" aria-label="Theme">
+          <option value="system">System</option>
+          <option value="light">Light</option>
+          <option value="dark">Dark</option>
+        </select>
+      </label>
+    </div>
+  </header>
+  <main id="main" class="wrap case-page" tabindex="-1">
+    <a class="case-back" href="../">All projects</a>
+    <div class="case-title">
+      <p class="eyebrow">Computer vision</p>
+      <h1>VLM-CNN Auditor</h1>
+      <p class="lede">A video review tool that uses a second model to flag objects YOLO might have missed.</p>
+      <div class="links">
+        <a class="button primary" href="https://github.com/YousefAlSalqan/vlm-cnn-auditor">View source</a>
+        <a class="button secondary" href="https://github.com/YousefAlSalqan/vlm-cnn-auditor/blob/main/docs/PROMPT_LOOP_RESULTS.md">Read the experiment notes</a>
+      </div>
+    </div>
+    <section class="case-section" aria-labelledby="auditor-workflow">
+      <h2 id="auditor-workflow">How it works</h2>
+      <ol class="case-stages">
+        <li><h3>Run YOLO</h3><p>The detector draws boxes for cups and mugs it sees in the video.</p></li>
+        <li><h3>Ask Qwen</h3><p>The vision-language model looks at sections of the same frames and describes any cups it sees.</p></li>
+        <li><h3>Review the evidence</h3><p>A person can accept, reject, or defer each suggestion. The tool saves the decision alongside the source frame.</p></li>
+      </ol>
+    </section>
+    <section class="case-section" aria-labelledby="auditor-results">
+      <h2 id="auditor-results">What happened on one video</h2>
+      <p>I ran YOLO again on the same cropped images Qwen saw. That helped separate the effect of using a second model from the effect of giving both models a closer look.</p>
+      <dl class="case-findings">
+        <div><dt>Hanging mugs</dt><dd>Qwen flagged them. YOLO found zero cups in the same crop.</dd></div>
+        <div><dt>Red-handled mug</dt><dd>Qwen flagged it. YOLO again found zero cups in the same crop.</dd></div>
+        <div><dt>Cup on a saucer</dt><dd>YOLO found it after cropping. A closer look was enough in this case.</dd></div>
+      </dl>
+      <p class="case-note">These examples come from one 27-second video. General detection accuracy and review-time savings are still open questions.</p>
+    </section>
+
+  </main>
+  <footer class="wrap site-footer">
+    <span>Yousef Al-Salqan</span>
+    <a href="https://github.com/YousefAlSalqan">GitHub</a>
+  </footer>
+</body>
+</html>

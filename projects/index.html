@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projects | Yousef Al-Salqan</title>
+  <meta name="description" content="Computer vision, applied AI, and software projects by Yousef Al-Salqan.">
+  <link rel="icon" href="../assets/favicon.png" type="image/png">
+  <link rel="stylesheet" href="../styles.css">
+  <script src="../script.js" defer></script>
+</head>
+<body class="project-portfolio">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap mast">
+      <a class="mark" href="../">Yousef Al-Salqan</a>
+      <nav aria-label="Main navigation">
+        <a href="../">Home</a>
+        <a href="./" aria-current="page">Projects</a>
+        <a href="../#experience">Experience</a>
+      </nav>
+      <label class="theme-control" hidden>Theme
+        <select id="theme" aria-label="Theme">
+          <option value="system">System</option>
+          <option value="light">Light</option>
+          <option value="dark">Dark</option>
+        </select>
+      </label>
+    </div>
+  </header>
+  <main id="main" class="wrap" tabindex="-1">
+    <section class="catalogue-heading" aria-labelledby="projects-heading">
+      <h1 id="projects-heading">Projects</h1>
+      <p class="lede">Computer vision, tools that people use, and experiments in how AI can help.</p>
+      <ul class="catalogue-links catalogue-jump" aria-label="Project topics">
+        <li><a href="#vision">Computer vision</a></li>
+        <li><a href="#apps">Apps and routing</a></li>
+        <li><a href="#tools">Tools and experiments</a></li>
+      </ul>
+    </section>
+
+    <section class="catalogue-section" id="vision" aria-labelledby="vision-heading">
+      <h2 id="vision-heading">Computer vision</h2>
+      <div class="catalogue-feature">
+        <article class="catalogue-feature-card">
+          <h3><a href="vlm-cnn-auditor/">VLM-CNN Auditor</a></h3>
+          <p>Can a second model spot a cup YOLO missed? I compared both models on the same video frames and built a tool to review the results.</p>
+          <a class="button primary" href="vlm-cnn-auditor/">Read the experiment</a>
+        </article>
+        <article class="catalogue-feature-card">
+          <h3><a href="bounding-box-labeller/">Bounding Box Labeller</a></h3>
+          <p>Fix the category on an image annotation and keep the box you already drew.</p>
+          <a class="button secondary" href="bounding-box-labeller/">See how it works</a>
+        </article>
+      </div>
+        <article class="catalogue-row">
+          <h3>Journey Log</h3>
+          <p>I built the filters that help the LOOKOUT team find recorded boat trips and the footage they need.</p>
+          <ul class="catalogue-links">
+            <li><a href="../#journey-heading">See screenshots</a></li>
+          </ul>
+        </article>
+        <article class="catalogue-row">
+          <h3>Maritime object detection</h3>
+          <p>Training notes for a YOLOv7 detector, from a baseline on the LOAF dataset to a two-class fine-tuning run.</p>
+          <ul class="catalogue-links">
+            <li><a href="https://github.com/YousefAlSalqan/LookOutInternshipStage1">Read training notes</a></li>
+          </ul>
+        </article>
+    </section>
+
+    <section class="catalogue-section" id="apps" aria-labelledby="apps-heading">
+      <h2 id="apps-heading">Apps and routing</h2>
+        <article class="catalogue-row">
+          <h3>Recall Commerce</h3>
+          <p>A chat prototype that remembers preferences and shows the messages behind each one.</p>
+          <ul class="catalogue-links">
+            <li><a href="recall-commerce/">Read the case study</a></li>
+          </ul>
+        </article>
+        <article class="catalogue-row">
+          <h3>WealthGuide</h3>
+          <p>A budgeting app that calculates a monthly plan and explains the numbers.</p>
+          <ul class="catalogue-links">
+            <li><a href="../#wealthguide-heading">See screenshots</a></li>
+            <li><a href="https://github.com/YousefAlSalqan/WealthGuide">Source</a></li>
+          </ul>
+        </article>
+        <article class="catalogue-row">
+          <h3>TransportAI</h3>
+          <p>An Irish transit planner with chat and maps, alongside a separate experiment in weighing safety and journey time.</p>
+          <ul class="catalogue-links">
+            <li><a href="https://github.com/YousefAlSalqan/Projects">App source</a></li>
+            <li><a href="https://github.com/YousefAlSalqan/Safety_Routing_Algorithm">Routing research</a></li>
+          </ul>
+        </article>
+        <article class="catalogue-row">
+          <h3>Boston navigation research</h3>
+          <p>Research for a walking app that could account for street conditions and how familiar a route feels.</p>
+          <ul class="catalogue-links">
+            <li><a href="https://github.com/YousefAlSalqan/navigation-startup">Read the research</a></li>
+          </ul>
+        </article>
+    </section>
+
+    <section class="catalogue-section" id="tools" aria-labelledby="tools-heading">
+      <h2 id="tools-heading">Tools and experiments</h2>
+        <article class="catalogue-row">
+          <h3>Ethereum transaction analyzer</h3>
+          <p>Enter a transaction hash to decode token transfers and approvals and see the signals behind a risk assessment.</p>
+          <ul class="catalogue-links">
+            <li><a href="https://github.com/YousefAlSalqan/Ethereum-Transaction-Security-Analyzer">Source</a></li>
+          </ul>
+        </article>
+        <article class="catalogue-row">
+          <h3>Impacto KYT</h3>
+          <p>A transaction review tool that turns blockchain activity into a risk summary for a payments compliance team.</p>
+          <ul class="catalogue-links">
+            <li><a href="https://github.com/YousefAlSalqan/ImpactoMoneyKYT">Source</a></li>
+          </ul>
+        </article>
+        <article class="catalogue-row">
+          <h3>Strikepay tip distribution</h3>
+          <p>A Python engine for splitting tips across a team and tracing how each payout was calculated.</p>
+          <ul class="catalogue-links">
+            <li><a href="https://github.com/YousefAlSalqan/StrikeTipPoolDistributionengine">Source</a></li>
+          </ul>
+        </article>
+        <article class="catalogue-row">
+          <h3>Distillation detection</h3>
+          <p>A Tumeryk project that looks across a conversation for signs of model distillation attempts.</p>
+          <ul class="catalogue-links">
+            <li><a href="../#distillation-detection">Project overview</a></li>
+          </ul>
+        </article>
+        <article class="catalogue-row">
+          <h3>LeetCode</h3>
+          <p>My practice solutions for data structures and algorithms.</p>
+          <ul class="catalogue-links">
+            <li><a href="https://github.com/YousefAlSalqan/LeetCode">Source</a></li>
+          </ul>
+        </article>
+    </section>
+  </main>
+  <footer class="wrap site-footer">
+    <span>Yousef Al-Salqan</span>
+    <a href="https://github.com/YousefAlSalqan">GitHub</a>
+  </footer>
+</body>
+</html>

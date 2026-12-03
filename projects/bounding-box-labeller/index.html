@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bounding Box Labeller | Yousef Al-Salqan</title>
+  <meta name="description" content="A small browser tool for drawing and correcting boxes around objects in an image.">
+  <link rel="icon" href="../../assets/favicon.png" type="image/png">
+  <link rel="stylesheet" href="../../styles.css">
+  <script src="../../script.js" defer></script>
+</head>
+<body class="project-portfolio">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap mast">
+      <a class="mark" href="../../">Yousef Al-Salqan</a>
+      <nav aria-label="Main navigation">
+        <a href="../../">Home</a>
+        <a href="../">Projects</a>
+        <a href="../../#experience">Experience</a>
+      </nav>
+      <label class="theme-control" hidden>Theme
+        <select id="theme" aria-label="Theme">
+          <option value="system">System</option>
+          <option value="light">Light</option>
+          <option value="dark">Dark</option>
+        </select>
+      </label>
+    </div>
+  </header>
+  <main id="main" class="wrap case-page" tabindex="-1">
+    <a class="case-back" href="../">All projects</a>
+    <div class="case-title">
+      <p class="eyebrow">Computer vision tools</p>
+      <h1>Bounding Box Labeller</h1>
+      <p class="lede">A small browser tool for drawing and correcting boxes around objects in an image.</p>
+      <div class="links">
+        <a class="button primary" href="https://github.com/YousefAlSalqan/LookoutCodingAgentTask">View source</a>
+        <a class="button secondary" href="https://github.com/YousefAlSalqan/LookoutCodingAgentTask#usage">Read the setup instructions</a>
+      </div>
+    </div>
+    <section class="case-section" aria-labelledby="labeller-problem">
+      <h2 id="labeller-problem">The problem</h2>
+      <p>If you put the wrong category on a box, you should be able to fix the label and preserve the work you already did. I built a small canvas tool to test that editing flow.</p>
+    </section>
+    <section class="case-section" aria-labelledby="labeller-flow">
+      <h2 id="labeller-flow">How to correct a label</h2>
+      <ol class="case-stages">
+        <li><h3>Pick a box</h3><p>Double-click a box to see the categories available for it.</p></li>
+        <li><h3>Choose the category</h3><p>Press the number shown next to the label you want. The box stays in place.</p></li>
+        <li><h3>Keep editing</h3><p>Use Escape to cancel before choosing or Ctrl+Z to undo a change.</p></li>
+      </ol>
+      <p class="case-note">Open <code>index.html</code> from the repository to try the three preloaded boxes in your browser.</p>
+    </section>
+
+  </main>
+  <footer class="wrap site-footer">
+    <span>Yousef Al-Salqan</span>
+    <a href="https://github.com/YousefAlSalqan">GitHub</a>
+  </footer>
+</body>
+</html>

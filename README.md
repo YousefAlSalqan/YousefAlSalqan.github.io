@@ -1,5 +1,9 @@
 # Yousef Al-Salqan
 
+My projects are spread across different GitHub repositories.<br>
+This site puts them in one place and explains what each one does.<br>
+You can see examples, read how the projects work, and find the code.
+
 Personal engineering portfolio: [yousefalsalqan.github.io](https://yousefalsalqan.github.io/).
 
 Static HTML, CSS and a small progressive-enhancement script. No runtime dependencies, build step, analytics, API keys or backend. GitHub Pages publishes `main` from the repository root.

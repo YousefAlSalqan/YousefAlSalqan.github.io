@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Recall Commerce | Yousef Al-Salqan</title>
+  <meta name="description" content="A shopping chat prototype that remembers preferences and shows where each one came from.">
+  <link rel="icon" href="../../assets/favicon.png" type="image/png">
+  <link rel="stylesheet" href="../../styles.css">
+  <script src="../../script.js" defer></script>
+</head>
+<body class="project-portfolio">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap mast">
+      <a class="mark" href="../../">Yousef Al-Salqan</a>
+      <nav aria-label="Main navigation">
+        <a href="../../">Home</a>
+        <a href="../">Projects</a>
+        <a href="../../#experience">Experience</a>
+      </nav>
+      <label class="theme-control" hidden>Theme
+        <select id="theme" aria-label="Theme">
+          <option value="system">System</option>
+          <option value="light">Light</option>
+          <option value="dark">Dark</option>
+        </select>
+      </label>
+    </div>
+  </header>
+  <main id="main" class="wrap case-page" tabindex="-1">
+    <a class="case-back" href="../">All projects</a>
+    <div class="case-title">
+      <p class="eyebrow">Applied AI</p>
+      <h1>Recall Commerce</h1>
+      <p class="lede">A shopping chat prototype that remembers preferences and shows where each one came from.</p>
+      <div class="links">
+        <a class="button primary" href="https://github.com/YousefAlSalqan/commerce-memory-assistant">View source</a>
+        <a class="button secondary" href="https://github.com/YousefAlSalqan/commerce-memory-assistant#demo-script">Read the demo steps</a>
+      </div>
+    </div>
+    <section class="case-section" aria-labelledby="recall-flow">
+      <h2 id="recall-flow">From conversation to memory</h2>
+      <ol class="case-stages">
+        <li><h3>Tell it a preference</h3><p>Say you usually order vegetarian food or prefer to stay within a certain budget.</p></li>
+        <li><h3>Review what it saved</h3><p>Open the memory and see the message that supports it. You can correct, confirm, or forget it.</p></li>
+        <li><h3>Start a new chat</h3><p>Ask what to order. The app can explain which saved preferences shaped its answer.</p></li>
+      </ol>
+    </section>
+    <section class="case-section" aria-labelledby="recall-rules">
+      <h2 id="recall-rules">What the app is allowed to remember</h2>
+      <p>The language model suggests what to save. Python checks those suggestions before they become active memories. Allergies and dietary restrictions require an explicit statement. Inferred cuisine, store, and budget preferences need support from separate sessions.</p>
+      <p class="case-note">The local demo can run with sample data and without an OpenAI key.</p>
+    </section>
+
+  </main>
+  <footer class="wrap site-footer">
+    <span>Yousef Al-Salqan</span>
+    <a href="https://github.com/YousefAlSalqan">GitHub</a>
+  </footer>
+</body>
+</html>

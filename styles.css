@@ -215,3 +215,134 @@ h3{font-size:25px;font-weight:580;line-height:1.3;letter-spacing:-.035em}
   .contact-inner>div>p{font-size:16px}.contact-links{justify-self:start}
   .site-footer{font-size:10px;gap:16px;padding-block:22px}
 }
+
+/* The project index and standalone case studies use the portfolio's theme. */
+.work-heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  justify-content: space-between;
+  gap: 16px 30px;
+}
+.work-heading .button { font-size: .875rem; }
+.featured-copy > p:not(.project-lede):not(.eyebrow):not(.project-note),
+.journey-intro > p, .project > p:not(.recognition) {
+  font-size: 1rem;
+  line-height: 1.65;
+}
+.project h3 a { text-underline-offset: .2em; }
+
+.project-portfolio nav a { font-size: .875rem; }
+.project-portfolio nav [aria-current="page"] {
+  color: var(--accent);
+  text-decoration: underline;
+}
+.catalogue-heading { padding-block: clamp(36px, 7vw, 88px) 42px; }
+.catalogue-heading h1, .case-title h1 {
+  max-width: 20ch;
+  font-size: clamp(2.5rem, 6vw, 5.25rem);
+  text-wrap: pretty;
+}
+.catalogue-heading .lede, .case-title .lede { max-width: 52ch; }
+.catalogue-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: start;
+  gap: 7px 20px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.catalogue-links a, .case-back {
+  font-size: .875rem;
+  font-weight: 600;
+  color: var(--accent);
+}
+.catalogue-jump { margin-top: 24px; }
+.catalogue-section { padding-block: 34px 45px; border-top: 1px solid var(--line); }
+.catalogue-section > h2 { margin-bottom: 26px; }
+.catalogue-feature {
+  display: grid;
+  grid-template-columns: 1.35fr 1fr;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+.catalogue-feature-card {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  gap: 16px;
+  padding: clamp(22px, 3vw, 38px);
+  border-radius: 12px;
+  border: 1px solid var(--line);
+  background: var(--paper);
+}
+.catalogue-feature-card:first-child { background: var(--accent-soft); }
+.catalogue-feature-card h3 { font-size: clamp(1.5rem, 2.9vw, 2.5rem); }
+.catalogue-feature-card h3 a { text-decoration: none; }
+.catalogue-feature-card p,
+.catalogue-row p,
+.case-section p,
+.case-findings dd { color: var(--muted); }
+.catalogue-feature-card p { max-width: 42ch; }
+.catalogue-feature-card .button { margin-top: auto; font-size: .875rem; }
+.catalogue-row {
+  display: grid;
+  grid-template-columns: minmax(12ch, .8fr) minmax(23ch, 1.65fr) minmax(10ch, .68fr);
+  align-items: baseline;
+  gap: 10px 28px;
+  padding-block: 21px;
+  border-top: 1px solid var(--line);
+}
+.catalogue-row h3 { font-size: 1.18rem; letter-spacing: -.02em; }
+.catalogue-row .catalogue-links { justify-content: end; }
+.case-page { max-width: 940px; padding-block: 34px 52px; }
+.case-title { margin-block: 34px 46px; }
+.case-title .eyebrow { font-size: .875rem; }
+.case-title .links { margin-top: 23px; }
+.case-title .button { font-size: .875rem; }
+.case-section { border-top: 1px solid var(--line); padding-block: 30px; }
+.case-section > p { max-width: 66ch; margin-top: 16px; }
+.case-stages {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+  padding: 0;
+  margin-block: 23px 0;
+  list-style-type: none;
+}
+.case-stages li {
+  padding: 20px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--paper);
+}
+.case-stages h3 { font-size: 1.15rem; margin-bottom: 8px; }
+.case-findings { margin: 24px 0 0; }
+.case-findings div {
+  display: grid;
+  grid-template-columns: 1fr 2.5fr;
+  gap: 8px 18px;
+  border-top: 1px solid var(--line);
+  padding-block: 12px;
+}
+.case-findings dt { font-weight: 650; }
+.case-findings dd { margin: 0; }
+.case-section .case-note {
+  max-width: none;
+  border-left: 2px solid var(--accent);
+  background: var(--accent-soft);
+  padding: 12px 16px;
+}
+.project-portfolio .site-footer { border-top: 1px solid var(--line); }
+
+@media (hover: hover) {
+  .catalogue-feature-card h3 a:hover { text-decoration: underline; }
+}
+@media (max-width: 767px) {
+  .catalogue-feature, .catalogue-row, .case-stages, .case-findings div { grid-template-columns: 1fr; }
+  .catalogue-row .catalogue-links { justify-content: start; }
+  .catalogue-section { padding-block: 24px 34px; }
+  .catalogue-section > h2 { margin-bottom: 20px; }
+  .case-title { margin-block: 27px 33px; }
+}
